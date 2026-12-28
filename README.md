@@ -6,7 +6,7 @@
 
 1. 浏览器安装 [Tampermonkey](https://www.tampermonkey.net/)（油猴）或 [ScriptCat](https://scriptcat.org/)（脚本猫）扩展；
 2. 从下面任一地址安装本脚本：
-   - Greasy Fork（油猴）：待发布后补充链接
+   - Greasy Fork（油猴）：https://greasyfork.org/zh-CN/scripts/613383
    - 脚本猫（ScriptCat）：https://scriptcat.org/zh-CN/script-show-page/9896
    - GitHub 直装：https://raw.githubusercontent.com/luolee112/lzu-auto-eval/main/lzu-auto-eval.user.js
 3. 打开教务系统评教页面（jwqe.lzu.edu.cn），右上角会出现橙色「自动评教」按钮。
